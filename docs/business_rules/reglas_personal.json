@@ -1,0 +1,27 @@
+{
+    "_comentario": "0 = Veterano (se revisan IDs especificos), 1 = Nuevo (se revisa todo) - DNI FICTICIOS DE EJEMPLO",
+    "veteranos_0": [
+        "00000001",
+        "00000002",
+        "00000003"
+    ],
+    "nuevos_1": [
+        "00000010",
+        "00000011"
+    ],
+    "veterano_p424_ids": [
+        9,
+        10,
+        11,
+        12,
+        14,
+        19,
+        20,
+        21,
+        22,
+        23,
+        26,
+        27,
+        28
+    ]
+}

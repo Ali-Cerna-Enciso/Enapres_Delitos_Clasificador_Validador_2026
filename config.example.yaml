@@ -1,0 +1,62 @@
+# ── Carpeta (dentro de data/raw/) ───────────────────────────────────────────
+raw_subfolder: "TU_CARPETA_AQUI"            # Subcarpeta con el .sav a procesar (ej. DATOS_BASE)
+
+# ── Prompt ──────────────────────────────────────────────────────────────────
+prompts:
+  version: 'example_version'                # Selecciona el prompt a usar de la carpeta de prompts
+
+# ── Procesamiento ───────────────────────────────────────────────────────────
+processing_mode: complex                    # complex=Flujo avanzado (múltiples variables), simple=Flujo directo
+sobremuestra: false                         # Opciones específicas del negocio
+
+# ── Filtro por analista (solo modo complex) ─────────────────────────────────
+analyst_filter:
+  enabled: true                             # true=filtra por analista/revisor, false=procesa todo
+  analyst: REVISOR_1                        # ALL/TODOS=sin filtro, o nombre: REVISOR_1, REVISOR_2
+  ubigeo_column: UBIGEO                     # Columna de zona geográfica o sector
+
+# ── Regex pre-API ───────────────────────────────────────────────────────────
+regex:
+  version: 'example'                        # Version de patrones regex a utilizar
+  enabled: true                             # true=activo en modo complex
+
+# ── Columnas del Archivo ────────────────────────────────────────────────────
+data_processing:
+  mode: complex                             
+  complex:
+    excel_code_column: CODIGO_DELITO        # Columna del código categórico
+    excel_text_column: OBSERVACION_TEXTO    # Columna del texto a analizar
+    crime_indicator_column: INDICADOR       # Columna de indicador (ej. 1=sí, 2=no)
+    crime_indicator_value: 1                # Valor que indica el caso de interés
+    id_components:                          # Columnas para crear ID único
+    - ZONA
+    - VIVIENDA
+    - ID_PERSONA
+    - ID_EVENTO
+  simple:
+    code_column: null                       # Columna de codigo (null si no existe)
+    id_column: ID                           # Columna ID unico
+    text_column: DESCRIPCION                # Columna con texto a analizar
+
+# ── Processing ──────────────────────────────────────────────────────────────
+processing:
+  batch_size: 700                           # Registros por lote
+  memory_cleanup_every: 5                   # Limpieza de memoria cada N lotes
+  pattern_min_count: 10                     # Minimo de repeticiones para patron
+  pattern_min_percent: 5.0                  # % minimo para filtrar patrones
+  max_concurrent_workers: 30                # Workers paralelos API
+  words_to_skip:                            # Palabras que NUNCA se eliminan del inicio
+  - 'ROBO'
+  - 'HURTO'
+  - 'ESTAFA'
+
+# ── API / Modelo IA ─────────────────────────────────────────────────────────
+api:
+  base_url: https://api.deepseek.com/v1     # Endpoint de la API (openai, deepseek, etc.)
+  model_name: deepseek-v4-flash             # deepseek-v4-flash, gpt-4o, etc.
+  max_retries: 3                            # Reintentos maximo
+  max_tokens: 3000                          # Tokens en respuesta
+  retry_delay: 60                           # Segundos entre reintentos
+  temperature: 0.1                          # 0.1=preciso, 1.0=creativo
+  timeout: 120                              # Timeout por request (segundos)
+  top_p: 0.9                                # Variabilidad de respuesta

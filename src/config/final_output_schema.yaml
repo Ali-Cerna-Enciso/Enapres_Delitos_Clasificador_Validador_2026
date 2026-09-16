@@ -1,0 +1,142 @@
+# Layout final del Excel validado.
+
+final_column_order:
+  - REPORTE
+  - TABLA_C1CAP0400A_DET_000A
+  - ID_C1CAP0400A_DET_000A
+  - ANIO
+  - MES
+  - CONGLOMERADO
+  - VIVIENDA
+  - HOGAR
+  - P201
+  - ID_ITEM
+  - NSELV
+  - VRESFIN
+  - RESFIN
+  - C15_1B
+  - NOMBRE_ODEI
+  - ID
+  - REPORTE_NEW
+  - TOT_HOGAR
+  - CLAVE
+  - VERSION_EXPORTACION
+  - C15_1A
+  - PERSONAL_NUEVO
+  - MOD_ENC
+  - TIPO_CARGA
+  - C15_5A
+  - C15_5B
+  - C15_2A
+  - C15_2B
+  - C15_3A
+  - C15_3B
+  - C15_4A
+  - C15_4B
+  - NOMBREDD
+  - NOMBREPP
+  - NOMBREDI
+  - NOMBRECP
+  - TSELV
+  - P208_A
+  - TABLA_HOGAR_000A
+  - ID_HOGAR_000A
+  - TABLA_C1CAP0400A_000A
+  - ID_C1CAP0400A_000A
+  - TABLA_C1CAP0400_000A
+  - ID_C1CAP0400_000A
+  - TABLA_C1CAP0200_000A
+  - ID_C1CAP0200_000A
+  - P400A_A
+  - P400A_B
+  - P400A_C
+  - P424_ID
+  - P424
+  - P424_12_O
+  - P424_22_O
+  - P424_28_O
+  - P425
+  - P428
+  - P429
+  - P429_O
+  - P432
+  - P432_O
+  - P433
+  - P433_O
+  - P436
+  - P436_COD
+  - P436_NOM
+  - P437
+  - P437_COD
+  - P437_NOM
+  - P438
+  - P438_COD
+  - P438_NOM
+  - P439
+  - P440
+  - P440_O
+  - P441
+  - P441_1
+  - P442
+  - P442_1
+  - P443
+  - P443_1
+  - P443_GLA
+  - P443_GLO
+  - P443_GAL
+  - P444
+  - P444_O
+  - P445
+  - P445_O
+  - P446
+  - P446_O
+  - P447
+  - P447_O
+  - P448
+  - P448_O
+  - P449
+  - P449_O
+  - P450
+  - P451_1
+  - P451_2
+  - P451_3
+  - P451_4
+  - P451_5
+  - P451_5_O
+  - P452
+  - OBS_400A
+  - FEC_ULT_CARGA
+  - OBSERVACION_CONSISTENCIA
+  - JUSTIFICACION_CAMPO
+  - UBIGEO
+
+ai_columns:
+  - COINCIDENCIA
+  - JUSTIFICACION_ACIERTO
+  - RAZONAMIENTO_GENERAL
+
+variant_aliases:
+  - standard: TABLA_C1CAP0400A_DET_000A
+    oversample: TABLA_SEG_C1CAP0400A_DET
+  - standard: ID_C1CAP0400A_DET_000A
+    oversample: ID_SEG_C1CAP0400A_DET_000A
+  - standard: TABLA_HOGAR_000A
+    oversample: TABLA_SEG_HOGAR_000A
+  - standard: ID_HOGAR_000A
+    oversample: ID_SEG_HOGAR
+  - standard: TABLA_C1CAP0400A_000A
+    oversample: TABLA_SEG_C1CAP0400A_000A
+  - standard: ID_C1CAP0400A_000A
+    oversample: ID_SEG_C1CAP0400A_000A
+  - standard: TABLA_C1CAP0200_000A
+    oversample: TABLA_SEG_C1CAP0200_000A
+  - standard: ID_C1CAP0200_000A
+    oversample: ID_SEG_C1CAP0200
+
+standard_only_optional_columns:
+  - TABLA_C1CAP0400_000A
+  - ID_C1CAP0400_000A
+
+globally_optional_columns:
+  - ID_ITEM
+  - UBIGEO

@@ -1,0 +1,103 @@
+# Ignorados
+
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+ENV/
+
+# Entorno local
+.env
+.env.local
+.env.backup
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Distribución/Empaquetado
+dist/
+build/
+*.egg-info/
+*.egg
+*.whl
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SPSS/Excel crudos
+*.sav
+*.SAV
+data/raw/
+data/raw/*
+!data/raw/.gitkeep
+
+# Resultados y procesados
+data/results/
+data/processed/
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Logs
+logs/
+logs/*
+!logs/.gitkeep
+*.log
+
+# pip
+.pip-cache/
+pip-wheel-metadata/
+downloaded-wheels/
+
+# Paquetes descargados para instalación offline
+offline/
+wheels/
+packages/
+local-packages/
+
+# Certificados locales
+certs/
+*.pem
+*.crt
+*.key
+*.p12
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Archivos temporales
+tmp/
+temp/
+*.tmp
+prompt_completo.txt
+
+# Salidas locales
+exports/
+reports/
+output/
+*.xlsx
+*.xls
+*.csv
+!requirements*.txt
+
+# DB locales
+*.db
+*.sqlite
+*.sqlite3
+config.yaml

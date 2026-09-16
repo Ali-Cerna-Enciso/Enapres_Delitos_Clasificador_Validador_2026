@@ -1,0 +1,6 @@
+{
+    "ANALISTA_1": ["REGION_A", "REGION_B"],
+    "ANALISTA_2": ["REGION_C", "REGION_D"],
+    "ANALISTA_3": ["REGION_E", "REGION_F"],
+    "ANALISTA_4": ["REGION_G"]
+}
