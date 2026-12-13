@@ -1,5 +1,7 @@
 # Clasificador y Validador de Delitos en Texto Libre
 
+> **Nota / Note:** versión pública temprana, hoy **desactualizada**. La versión que se usa en la práctica evolucionó bastante y no es pública. Early public version, now **outdated**; the version in actual use has moved on and is not public. Proyecto activo / active project: [INEI_WEB_ENAPRES-](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-).
+
 Valida consistencia entre respuestas categóricas y observaciones de texto libre en encuestas de seguridad ciudadana. Pre-procesamiento con LLMs para analistas de datos.
 
 ---
